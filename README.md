@@ -284,6 +284,7 @@ Inspect the database:
 npm run db:studio
 ```
 
+Link: https://preperapp.vercel.app/
 Run migrations against the production Neon database:
 
 ```bash
